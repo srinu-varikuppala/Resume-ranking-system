@@ -92,7 +92,8 @@ Running the Project
 ---
 
 ## Sample Output
-![](<output demo.png>)
+<img width="1171" height="139" alt="output demo" src="https://github.com/user-attachments/assets/17303123-fcca-4f8f-a998-01e871fadb19" />
+
 
 ---
 
