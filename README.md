@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Resume Screening System using Machine Learning
 
 ## Overview
@@ -111,7 +111,6 @@ Running the Project
 
 Srinu Varikuppala
 
-=======
 # Resume-ranking
 A Python-based resume ranking tool that ranks top 100  against job descriptions using TF-IDF vectorization and Cosine Similarity mapping.
->>>>>>> 09f629357abaa71c49e63ef1c66a87454fca282a
+
